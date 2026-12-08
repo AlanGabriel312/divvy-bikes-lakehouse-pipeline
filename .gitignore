@@ -1,0 +1,23 @@
+# Checkpoints e arquivos temporários do Jupyter
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+*-checkpoint.py
+
+# Dados brutos locais (muito pesados para o GitHub)
+Database_Divvy_Bike_Sharing_Data/
+*.csv
+*.parquet
+
+# Ambiente Python e cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Arquivos de sistema operacional e IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
